@@ -1,16 +1,10 @@
-## Hi there 👋
-
-<!--
-**julianpercovich/julianpercovich** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hola, mi nombre es Julian Percovich Giuliani 👋
+### Tengo quince años y estudio en la IMPA
+### Estoy en 4to Año de la especialidad de avionica
+![alt text](image.png)}
+# Cosas que me gusta hacer ​😁​​😁​​😁​:
+### Jugar a la compu y a la play
+### Ver series
+### Estudiar cosas que me gusten
+### Juntarme con amigos
+### Hacer deporte
