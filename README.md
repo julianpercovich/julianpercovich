@@ -1,5 +1,5 @@
 # Hola, mi nombre es Julian Percovich Giuliani 👋
-### Tengo quince años y estudio en la IMPA
+### Tengo dieciseis años y estudio en la IMPA
 ### Estoy en 4to Año de la especialidad de avionica
 ![alt text](image.png)}
 # Cosas que me gusta hacer ​😁​​😁​​😁​:
